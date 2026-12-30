@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRAGON SERVICE — Ремонт радиаторов, интеркулеров и ходовой</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">
+        <img src="./assets/logo.jpg" alt="DRAGON SERVICE" class="logo__img">
+        <span class="logo__text">DRAGON SERVICE</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#tech" class="nav__link">Технологии</a>
+        <a href="#calculator" class="nav__link">Калькулятор</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a href="#" class="icon-btn icon-btn--max js-max-link" target="_blank" rel="noopener" aria-label="MAX">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 2.76 1.4 5.23 3.6 6.88-.18 1.48-.76 2.91-1.46 3.84-.16.21-.02.52.24.49 1.94-.22 3.89-.95 5.18-1.69.78.18 1.6.28 2.44.28 5.52 0 10-4.03 10-9S17.52 2 12 2zm-3.5 10.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3.5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3.5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg>
+        </a>
+        <a href="tel:+70000000000" class="icon-btn icon-btn--phone js-phone-link" aria-label="Позвонить">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Меню"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <section class="hero" id="hero">
+    <video class="hero__video bg-video" poster="./assets/hero_bg.jpg" muted loop playsinline preload="metadata">
+      <source src="./assets/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__overlay"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge">ПРОФЕССИОНАЛЬНЫЙ СЕРВИС</span>
+        <h1 class="hero__title">РЕМОНТ РАДИАТОРОВ, ИНТЕРКУЛЕРОВ И ХОДОВОЙ ЧАСТИ</h1>
+        <p class="hero__subtitle">Аргонная сварка, герметичная пайка, опрессовка под давлением и диагностика подвески с гарантией.</p>
+        <div class="hero__btns">
+          <a href="#calculator" class="btn btn--primary">РАССЧИТАТЬ СТОИМОСТЬ</a>
+          <a href="#services" class="btn btn--glass">НАШИ УСЛУГИ</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+                        <div class="gear-wrapper">
+          <img src="./assets/gear.png" alt="" class="gear-img" aria-hidden="true"><div class="gear-logo" style="position:absolute;z-index:10;width:61%;height:61%;border-radius:50%;overflow:hidden;border:3px solid #94A3B8;box-shadow:0 0 24px rgba(0,0,0,0.9);"><img src="./assets/logo.jpg" alt="DRAGON SERVICE" style="width:100%;height:100%;object-fit:cover;transform:scale(1.34);"></div>
+          <div class="gear-logo" style="position:absolute;z-index:10;width:61%;height:61%;border-radius:50%;overflow:hidden;border:3px solid #94A3B8;box-shadow:0 0 24px rgba(0,0,0,0.9);"><img src="./assets/logo.jpg" alt="DRAGON SERVICE" style="width:100%;height:100%;object-fit:cover;transform:scale(1.34);"></div>
+        </div>
+      </div>
+      </div>
+      </div>
+    </div>
+  </section>
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">НАШИ УСЛУГИ</h2>
+        <p class="section__desc">Восстанавливаем герметичность систем охлаждения, наддува и надёжность ходовой части</p>
+      </div>
+      <div class="services__grid">
+        <article class="card service-card">
+          <div class="service-card__top">
+            <span class="service-card__tag">Система охлаждения</span>
+            <h3 class="service-card__title">Пайка радиаторов</h3>
+            <p class="service-card__text">Устранение течей медных, латунных и алюминиевых радиаторов, замена пластиковых бачков на алюминиевые.</p>
+          </div>
+          <div class="service-card__bottom">
+            <div class="service-card__price">от 2 500 ₽</div>
+            <button type="button" class="btn btn--primary btn--sm js-book-service" data-service="radiator">Записаться</button>
+          </div>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__top">
+            <span class="service-card__tag">Турбонаддув</span>
+            <h3 class="service-card__title">Аргонная сварка интеркулеров</h3>
+            <p class="service-card__text">Сварка трещин и пробоев сот в среде аргона, правка геометрии патрубков и усиление бачков.</p>
+          </div>
+          <div class="service-card__bottom">
+            <div class="service-card__price">от 3 000 ₽</div>
+            <button type="button" class="btn btn--primary btn--sm js-book-service" data-service="intercooler">Записаться</button>
+          </div>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__top">
+            <span class="service-card__tag">Диагностика</span>
+            <h3 class="service-card__title">Опрессовка и промывка</h3>
+            <p class="service-card__text">Проверка герметичности под рабочим давлением в ванне, выявление микротрещин и промывка сот.</p>
+          </div>
+          <div class="service-card__bottom">
+            <div class="service-card__price">от 1 500 ₽</div>
+            <button type="button" class="btn btn--primary btn--sm js-book-service" data-service="pressure">Записаться</button>
+          </div>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__top">
+            <span class="service-card__tag">Подвеска и рулевое</span>
+            <h3 class="service-card__title">Ремонт ходовой части</h3>
+            <p class="service-card__text">Комплексная диагностика подвески, замена рычагов, сайлентблоков, амортизаторов и шаровых.</p>
+          </div>
+          <div class="service-card__bottom">
+            <div class="service-card__price">от 1 200 ₽</div>
+            <button type="button" class="btn btn--primary btn--sm js-book-service" data-service="chassis">Записаться</button>
+          </div>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__top">
+            <span class="service-card__tag">Трансмиссия 4WD</span>
+            <h3 class="service-card__title">Ремонт полного привода</h3>
+            <p class="service-card__text">Обслуживание и ремонт муфт подключения, раздаточных коробок, редукторов, карданных валов и приводов 4WD.</p>
+          </div>
+          <div class="service-card__bottom">
+            <div class="service-card__price">от 3 500 ₽</div>
+            <button type="button" class="btn btn--primary btn--sm js-book-service" data-service="awd">Записаться</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tech" id="tech">
+    <video class="tech__video bg-video" muted loop playsinline preload="none">
+      <source src="./assets/tech.mp4" type="video/mp4">
+    </video>
+    <div class="tech__overlay"></div>
+    <div class="container tech__inner">
+      <div class="section__head">
+        <h2 class="section__title">ТЕХНОЛОГИИ И ОБОРУДОВАНИЕ</h2>
+        <p class="section__desc">Точный контроль каждого шва и узла перед установкой на автомобиль</p>
+      </div>
+      <div class="tech__grid">
+        <div class="glass-card"><div class="glass-card__num">01</div><h3 class="glass-card__title">Аргонодуговая сварка TIG</h3><p class="glass-card__text">Профессиональные инверторы AC/DC для тонкостенного алюминия без прожига соседних сот.</p></div>
+        <div class="glass-card"><div class="glass-card__num">02</div><h3 class="glass-card__title">Стенд опрессовки</h3><p class="glass-card__text">Обязательная проверка избыточным давлением до 3 атмосфер после каждого ремонта.</p></div>
+        <div class="glass-card"><div class="glass-card__num">03</div><h3 class="glass-card__title">Высокотемпературная пайка</h3><p class="glass-card__text">Специализированные припои и флюсы по алюминию и меди для надёжной фиксации трубок.</p></div>
+        <div class="glass-card"><div class="glass-card__num">04</div><h3 class="glass-card__title">Гарантия герметичности</h3><p class="glass-card__text">Фиксируем выполненные работы и даём гарантию на сварные швы, пайку и элементы подвески.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section calculator" id="calculator">
+    <video class="calculator__video bg-video" muted loop playsinline preload="none">
+      <source src="./assets/booking.mp4" type="video/mp4">
+    </video>
+    <div class="calculator__overlay"></div>
+    <div class="container calculator__inner">
+      <div class="calc-box">
+        <div class="calc-box__head">
+          <h2 class="section__title">КАЛЬКУЛЯТОР И ЗАПИСЬ</h2>
+          <p class="section__desc">Выберите нужные работы для расчёта стоимости и оставьте заявку</p>
+        </div>
+        <form class="calc-form" id="bookingForm" novalidate>
+          <div class="hp-field" aria-hidden="true">
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Выберите работы (можно несколько)</label>
+            <div class="multiselect" id="serviceMultiselect">
+              <div class="multiselect__control" id="multiselectTrigger" tabindex="0" role="button" aria-expanded="false">
+                <div class="multiselect__tags" id="multiselectTags">
+                  <span class="multiselect__placeholder">Нажмите, чтобы выбрать услуги...</span>
+                </div>
+                <span class="multiselect__arrow">▾</span>
+              </div>
+              <div class="multiselect__dropdown" id="multiselectDropdown">
+                <div class="multiselect__options" id="multiselectOptions">
+                  <label class="ms-option"><input type="checkbox" value="radiator" data-title="Пайка радиатора" data-price="2500"><span class="ms-option__box"></span><span class="ms-option__name">Пайка радиатора</span><span class="ms-option__price">от 2 500 ₽</span></label>
+                  <label class="ms-option"><input type="checkbox" value="intercooler" data-title="Аргонная сварка интеркулера" data-price="3000"><span class="ms-option__box"></span><span class="ms-option__name">Аргонная сварка интеркулера</span><span class="ms-option__price">от 3 000 ₽</span></label>
+                  <label class="ms-option"><input type="checkbox" value="pressure" data-title="Опрессовка и промывка" data-price="1500"><span class="ms-option__box"></span><span class="ms-option__name">Опрессовка и промывка</span><span class="ms-option__price">от 1 500 ₽</span></label>
+                  <label class="ms-option"><input type="checkbox" value="chassis" data-title="Ремонт ходовой части" data-price="1200"><span class="ms-option__box"></span><span class="ms-option__name">Ремонт ходовой части</span><span class="ms-option__price">от 1 200 ₽</span></label>
+                  <label class="ms-option"><input type="checkbox" value="awd" data-title="Ремонт полного привода" data-price="3500"><span class="ms-option__box"></span><span class="ms-option__name">Ремонт полного привода</span><span class="ms-option__price">от 3 500 ₽</span></label>
+                  <label class="ms-option"><input type="checkbox" value="tank" data-title="Замена бачка на алюминиевый" data-price="4500"><span class="ms-option__box"></span><span class="ms-option__name">Замена бачка на алюминиевый</span><span class="ms-option__price">от 4 500 ₽</span></label>
+                </div>
+                <div class="multiselect__footer">
+                  <button type="button" class="btn btn--primary btn--sm" id="multiselectDone">Готово</button>
+                </div>
+              </div>
+            </div>
+            <span class="form-error" id="serviceError"></span>
+          </div>
+          <div class="calc-total">
+            <span class="calc-total__label">Ориентировочная стоимость:</span>
+            <span class="calc-total__value" id="totalPrice">0 ₽</span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName" class="form-label">Ваше имя</label>
+              <input type="text" id="clientName" name="clientName" class="form-input" placeholder="Например, Алексей" autocomplete="name">
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="clientPhone" class="form-label">Телефон для связи</label>
+              <input type="tel" id="clientPhone" name="clientPhone" class="form-input" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+              <span class="form-error" id="phoneError"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">ЗАПИСАТЬСЯ НА РЕМОНТ</button>
+          <div class="form-status" id="formStatus" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#hero" class="logo"><img src="./assets/logo.jpg" alt="DRAGON SERVICE" class="logo__img"><span class="logo__text">DRAGON SERVICE</span></a>
+          <p class="footer__desc">Специализированный автосервис по ремонту радиаторов, интеркулеров, аргонной сварке и обслуживанию ходовой части.</p>
+        </div>
+        <div class="footer__info">
+          <h3 class="footer__heading">Адрес</h3><p class="footer__text">г. Волгодонск, ул. Окружная, 14</p><br><h3 class="footer__heading">Режим работы</h3>
+          <p class="footer__text">Пн – Сб: с 09:00 до 20:00</p>
+          <p class="footer__text">Воскресенье: по предварительной записи</p>
+        </div>
+        <div class="footer__contacts">
+          <h3 class="footer__heading">Приёмка и консультация</h3>
+          <a href="tel:+70000000000" class="footer__phone js-phone-link js-phone-text">+7 (000) 000-00-00</a>
+          <div class="footer__btns">
+            <a href="#" class="btn btn--max js-max-link" target="_blank" rel="noopener">Написать в MAX</a>
+            <a href="tel:+70000000000" class="btn btn--phone js-phone-link">Позвонить</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom"><span>© 2026 DRAGON SERVICE. Все права защищены.</span></div>
+    </div>
+  </footer>
+  <div id="toastNotify" style="display:none;position:fixed;bottom:24px;right:24px;z-index:10000;max-width:340px;background:#161B26;color:#F8FAFC;border:1px solid #6366F1;border-radius:12px;padding:14px 18px;box-shadow:0 12px 32px rgba(0,0,0,0.85);font-size:13px;line-height:1.45;"></div>`n  <script src="./script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
